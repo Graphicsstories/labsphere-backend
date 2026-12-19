@@ -1,0 +1,115 @@
+﻿
+const mongoose = require("mongoose");
+
+const userSchema = new mongoose.Schema({
+  name: {
+    type: String,
+    required: true,
+    trim: true,
+    minlength: 2
+  },
+
+  username: {
+    type: String,
+    required: true,
+    unique: true,
+    trim: true,
+    lowercase: true
+  },
+
+  email: {
+    type: String,
+    required: true,
+    unique: true,
+    trim: true,
+    lowercase: true
+  },
+
+  callingCode: {
+    type: String,
+    default: "+91"
+  },
+
+  phoneE164: {
+    type: String,
+    default: null
+  },
+
+  userType: {
+    type: String,
+    enum: ["student", "researcher", "educator", "mentor_applicant", "other"],
+    required: true
+  },
+
+  // Account access level
+  role: {
+    type: String,
+    enum: ["user", "admin", "superadmin"],
+    default: "user"
+  },
+
+  // Subscription plan (separate from admin role)
+  plan: {
+    type: String,
+    enum: ["free", "premium"],
+    default: "free"
+  },
+
+  // Account status
+  isActive: {
+    type: Boolean,
+    default: true
+  },
+
+  lastLoginAt: {
+    type: Date,
+    default: null
+  },
+
+  passwordHash: {
+    type: String,
+    required: true,
+    select: false
+  },
+
+  isEmailVerified: {
+    type: Boolean,
+    default: false
+  },
+
+  emailOtpHash: {
+    type: String,
+    select: false
+  },
+
+  emailOtpExpiresAt: {
+    type: Date,
+    select: false
+  },
+
+  emailOtpResendAfter: {
+    type: Date,
+    select: false
+  },
+
+  emailOtpAttempts: {
+    type: Number,
+    default: 0,
+    select: false
+  },
+
+  passwordResetHash: {
+    type: String,
+    select: false
+  },
+
+  passwordResetExpiresAt: {
+    type: Date,
+    select: false
+  }
+
+}, {
+  timestamps: true
+});
+
+module.exports = mongoose.model("User", userSchema);

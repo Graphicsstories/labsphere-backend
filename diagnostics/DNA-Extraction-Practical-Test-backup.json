@@ -1,0 +1,122 @@
+﻿{
+    "_id":  "6b195cae17554f3ee4e9aa8e",
+    "title":  "DNA Extraction Practical-Test",
+    "description":  "A laboratory practical demonstrating the isolation of DNA from biological samples.TEST sample",
+    "aim":  "o isolate DNA from a biological sample.",
+    "principle":  "DNA can be separated from cellular components using cell lysis, separation and precipitation",
+    "methodology":  [
+
+                    ],
+    "instruments":  [
+
+                    ],
+    "materials":  [
+
+                  ],
+    "advantages":  [
+
+                   ],
+    "limitations":  [
+
+                    ],
+    "results":  "",
+    "category":  "Molecular Biology",
+    "difficulty":  "beginner",
+    "tags":  [
+
+             ],
+    "createdBy":  "6b18ccfeb83c56fa6bc35d20",
+    "isPublished":  true,
+    "formulas":  [
+
+                 ],
+    "images":  [
+
+               ],
+    "videos":  [
+
+               ],
+    "createdAt":  "2026-12-09T13:50:38.341Z",
+    "updatedAt":  "2026-12-11T02:27:55.947Z",
+    "__v":  0,
+    "instrumentGuides":  [
+                             {
+                                 "name":  "Centrifuge",
+                                 "purpose":  "",
+                                 "handling":  "",
+                                 "safety":  "",
+                                 "maintenance":  "",
+                                 "_id":  "6b1b5fabb6ae874b87e28a96"
+                             }
+                         ],
+    "observations":  [
+                         {
+                             "title":  "DNA Precipitation",
+                             "description":  "A visible precipitate appears after adding alcohol",
+                             "interpretation":  "Indicates precipitation of nucleic acid",
+                             "_id":  "6b1b5fabb6ae874b87e28a94"
+                         },
+                         {
+                             "title":  "Sample Appearance",
+                             "description":  "The solution becomes cloudy",
+                             "interpretation":  "May indicate material suspended in the solution",
+                             "_id":  "6b1b5fabb6ae874b87e28a95"
+                         }
+                     ],
+    "procedureSteps":  [
+                           {
+                               "stepNumber":  1,
+                               "title":  "Step 1",
+                               "instructions":  "Step 1 — Prepare  the sample",
+                               "duration":  "",
+                               "imageUrl":  "",
+                               "videoUrl":  "",
+                               "caution":  "",
+                               "_id":  "6b1b5fabb6ae874b87e28a97"
+                           }
+                       ],
+    "reagentDetails":  [
+
+                       ],
+    "safetyPrecautions":  [
+                              "Prepare the sample | Collect and label the sample | 5 minutes | Wear gloves | https://example.com/step1.jpg | https://example.com/video1",
+                              "Add extraction buffer | Mix gently with the sample | 2 minutes | Avoid splashing | |"
+                          ],
+    "relatedArticles":  [
+                            {
+                                "_id":  "6b195c2717554f3ee4e9aa8d",
+                                "title":  "DNA Extraction: Principles and Methods-Test one",
+                                "abstract":  "This article explains the principles, major steps, and applications of DNA extraction in molecular biology research.",
+                                "authors":  [
+
+                                            ],
+                                "journal":  "",
+                                "publicationDate":  null,
+                                "doi":  "",
+                                "url":  "https://www.ncbi.nlm.nih.gov/",
+                                "source":  "Other",
+                                "category":  "Molecular Biology",
+                                "keywords":  [
+
+                                             ]
+                            }
+                        ],
+    "relatedInstruments":  [
+                               {
+                                   "_id":  "6b195af617554f3ee4e9aa8c",
+                                   "name":  "Laboratory Centrifuge-Test",
+                                   "description":  "An instrument used to separate components of a sample based on density by applying centrifugal force.",
+                                   "principle":  "",
+                                   "workingMechanism":  "",
+                                   "applications":  [
+
+                                                    ],
+                                   "components":  [
+
+                                                  ],
+                                   "category":  "Laboratory Equipment",
+                                   "imageUrl":  "",
+                                   "videoUrl":  ""
+                               }
+                           ]
+}
